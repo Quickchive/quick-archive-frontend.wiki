@@ -7,6 +7,12 @@ container는 주로 여러 개의 요소를 감싸는 div이고,
 
 wrapper는 단일 요소의 레이아웃을 위한 div를 말한다.
 
+1. 여백
+2. 최대 너비를 설정
+3. 가운데 정렬
+
+
+
 
 
 [Vue3 스타일 가이드](https://v3-docs.vuejs-korea.org/style-guide/)
